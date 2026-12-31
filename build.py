@@ -13,8 +13,8 @@ SITE_NAME = "Peoria Chimney Sweep"
 # until DNS for chimneysweeppeoriail.com is pointed at Pages.
 DOMAIN = "https://chimneysweeppeoriail.com"
 BASE = ""  # "" at domain root; "/repo-name" only for project Pages path hosting
-PHONE_DISPLAY = "(309) 681-5707"
-PHONE_TEL = "+13096815707"
+PHONE_DISPLAY = "(309) 306-7497"
+PHONE_TEL = "+13093067497"
 BRAND = "Peoria Chimney Sweep"
 CITY = "Peoria"
 STATE = "IL"
@@ -462,7 +462,7 @@ BLOG_POSTS = [
 <p>Freeze-thaw cracks crowns across the Peoria metro. A cap on a failing crown is a band-aid. If the concrete top is crumbling, crown work belongs in the conversation. We would rather say that up front than sell a cap that cannot do its job.</p>
 <p>Cap materials matter too. Thin metal that rusts out in a couple of seasons is not a bargain. Stainless options cost more up front and usually last longer outdoors. Fit matters more than brand names on a website. Wrong size leaks or chokes draft.</p>
 <p>More detail is on the <a href="/services/chimney-cap-installation/">chimney cap installation</a> page. Caps also pair well with a yearly <a href="/services/chimney-sweep/">sweep</a> so you are not paying two trip charges for related work.</p>
-<p>If you want it handled, <a href="/contact/">request a callback</a> or call (309) 681-5707.</p>
+<p>If you want it handled, <a href="/contact/">request a callback</a> or call (309) 306-7497.</p>
 """,
     },
     {
@@ -494,7 +494,7 @@ BLOG_POSTS = [
 <h2>What we do if you call us</h2>
 <p>We cover floors, vacuum while we clean, and tell you what we found. If you need a cap or crown work, you get a direct quote. If everything looks fine, you get to enjoy the fireplace without a sales speech.</p>
 <p>Home sale coming up? Say that when you book. Inspection level should match the situation, especially when a buyer or home inspector is involved.</p>
-<p>Ready for hands-on help? <a href="/contact/">Request service</a> or call (309) 681-5707.</p>
+<p>Ready for hands-on help? <a href="/contact/">Request service</a> or call (309) 306-7497.</p>
 """,
     },
     {
@@ -530,7 +530,7 @@ BLOG_POSTS = [
 <li>Moving into a house and trusting nothing: do both before winter if the budget allows</li>
 </ul>
 <p>New construction is not automatically safe. Builder-grade dryer vents get crushed in joist bays. Prefab fireplaces still need clear terminations. Age of the house matters less than condition of the path heat and exhaust travel through.</p>
-<p>If you are unsure, call (309) 681-5707 and describe the house. We will point you at the job that matches the symptom.</p>
+<p>If you are unsure, call (309) 306-7497 and describe the house. We will point you at the job that matches the symptom.</p>
 """,
     },
 ]
@@ -742,7 +742,7 @@ def base(title: str, meta: str, path: str, body: str, extra_head: str = "", robo
           </div>
         </div>
   </footer>
-  <script src="/js/main.js?v=20260927" defer></script>
+  <script src="/js/main.js?v=20261231" defer></script>
 </body>
 </html>
 """)

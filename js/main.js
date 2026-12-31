@@ -3,8 +3,8 @@
  * Phone/email are placeholders until CallRail (or similar) is wired.
  */
 (function () {
-  const PHONE_DISPLAY = "(309) 681-5707";
-  const PHONE_TEL = "+13096815707";
+  const PHONE_DISPLAY = "(309) 306-7497";
+  const PHONE_TEL = "+13093067497";
   const FORM_ENDPOINT = "https://formsubmit.co/ajax/peoriachimneysweep@gmail.com";
   // Snapshot of consent wording shown on the form at submission time.
   // Keep in sync with the visible checkbox label in build.py lead_form().
